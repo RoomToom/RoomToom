@@ -15,9 +15,9 @@
 
 ## 🔗 Featured Projects  
 - [📚 Magazine App (FastAPI + Docker)](https://github.com/RoomToom/web-magazine-FastAPI)  
+- [🐈‍⬛ Spy Cat Agency (FastAPI + SQLAlchemy + Next.js)](https://github.com/RoomToom/Spy-Cat-Agency)
 - [🤖 Funny LLM Chatbot](https://github.com/RoomToom/test_AI)  
 - [💳 Credit System (FastAPI)](https://github.com/RoomToom/fastapi-credit-system)
-- [🐈‍⬛ Spy Cat Agency (FastAPI + SQLAlchemy + Next.js)](https://github.com/RoomToom/Spy-Cat-Agency)
 
 # 💻 Tech Stack:  
 ![Python](https://img.shields.io/badge/Python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)  ![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)  ![Django](https://img.shields.io/badge/Django-092E20.svg?style=for-the-badge&logo=django&logoColor=white)  ![Node.js](https://img.shields.io/badge/Node.js-43853D.svg?style=for-the-badge&logo=node.js&logoColor=white)  
